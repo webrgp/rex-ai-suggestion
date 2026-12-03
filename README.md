@@ -162,3 +162,7 @@ Remove the line from `~/.zshrc`, delete this folder, and open a new shell.
 Nothing else is installed. The only file written is `AI_SUGGEST_DEBUG_LOG`,
 if you set it. A temporary file in `$TMPDIR` is also written and deleted
 straight away when ghost text is shown, to check your INT trap.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
